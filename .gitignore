@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+*.latexmkrc
+*.tex
+/Rapport/
+/data/
+*.csv
+*.pcap

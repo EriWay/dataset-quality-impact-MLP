@@ -1,0 +1,66 @@
+2026-05-31 18:32:05 - INFO - === Configuration initiale ===
+2026-05-31 18:32:05 - INFO - Fichier de log: CNN.log
+2026-05-31 18:32:05 - INFO - ✓ Setup et fonctions utilitaires configurés
+2026-05-31 18:32:05 - INFO - 
+============================================================
+2026-05-31 18:32:05 - INFO - ENTRAÎNEMENT DU MODÈLE
+2026-05-31 18:32:05 - INFO - ============================================================
+2026-05-31 18:32:05 - INFO - Dataset train/val: data\altered\50%Bot.csv
+2026-05-31 18:32:05 - INFO - Lignes brutes: 3,857
+2026-05-31 18:32:05 - INFO - Après nettoyage: 3,845 (suppr NaN: 12)
+2026-05-31 18:32:05 - INFO - 
+Classes détectées:
+2026-05-31 18:32:06 - INFO - 
+Découpage Train/Val:
+2026-05-31 18:32:06 - INFO -   - Train: 3,076
+2026-05-31 18:32:06 - INFO -   - Validation: 769
+2026-05-31 18:32:06 - INFO - 
+Entraînement du modèle...
+2026-05-31 18:32:06 - INFO - ✓ Entraînement terminé
+2026-05-31 18:32:06 - INFO - 
+Résultats sur Validation:
+2026-05-31 18:32:06 - INFO -   Accuracy: 0.9831
+2026-05-31 18:32:06 - INFO -   Precision (macro): 0.9837
+2026-05-31 18:32:06 - INFO -   Recall (macro): 0.9828
+2026-05-31 18:32:06 - INFO -   F1-score (macro): 0.9831
+2026-05-31 18:32:06 - INFO - 
+✓ Modèle entraîné et prêt pour l'évaluation
+2026-05-31 18:32:06 - INFO - Exécutez la cellule suivante pour évaluer sur de nouvelles données
+2026-05-31 18:32:06 - INFO - 
+============================================================
+2026-05-31 18:32:06 - INFO - ÉVALUATION DU MODÈLE
+2026-05-31 18:32:06 - INFO - ============================================================
+2026-05-31 18:32:06 - INFO - Dataset de test: data\altered\Bot_0.csv
+2026-05-31 18:32:08 - INFO - Lignes brutes: 191,033
+2026-05-31 18:32:08 - INFO - Après nettoyage: 190,911 (suppr NaN: 122, labels inconnus: 0)
+2026-05-31 18:32:09 - INFO - 
+Résultats Globaux:
+2026-05-31 18:32:09 - INFO -   Accuracy globale: 0.9676
+2026-05-31 18:32:09 - INFO - 
+--- RÉSULTATS DÉTAILLÉS PAR CLASSE ---
+2026-05-31 18:32:09 - INFO - 
+Classe : BENIGN
+2026-05-31 18:32:09 - INFO -   - Vrais Positifs (TP)  : 182,775
+2026-05-31 18:32:09 - INFO -   - Faux Négatifs (FN)   : 6,180  (Taux FNR: 0.0327)
+2026-05-31 18:32:09 - INFO -   - Faux Positifs (FP)   : 2  (Taux FPR: 0.0010)
+2026-05-31 18:32:09 - INFO -   - Vrais Négatifs (TN)  : 1,954
+2026-05-31 18:32:09 - INFO -   - Précision            : 1.0000
+2026-05-31 18:32:09 - INFO -   - Rappel (Sensibilité) : 0.9673
+2026-05-31 18:32:09 - INFO -   - F1-Score             : 0.9834
+2026-05-31 18:32:09 - INFO -   - ROC-AUC              : 0.9955
+2026-05-31 18:32:09 - INFO - 
+Classe : Bot
+2026-05-31 18:32:09 - INFO -   - Vrais Positifs (TP)  : 1,954
+2026-05-31 18:32:09 - INFO -   - Faux Négatifs (FN)   : 2  (Taux FNR: 0.0010)
+2026-05-31 18:32:09 - INFO -   - Faux Positifs (FP)   : 6,180  (Taux FPR: 0.0327)
+2026-05-31 18:32:09 - INFO -   - Vrais Négatifs (TN)  : 182,775
+2026-05-31 18:32:09 - INFO -   - Précision            : 0.2402
+2026-05-31 18:32:09 - INFO -   - Rappel (Sensibilité) : 0.9990
+2026-05-31 18:32:09 - INFO -   - F1-Score             : 0.3873
+2026-05-31 18:32:09 - INFO -   - ROC-AUC              : 0.9955
+2026-05-31 18:32:09 - INFO - 
+Prédiction sur une ligne de test:
+2026-05-31 18:32:09 - INFO -   Classe: BENIGN
+2026-05-31 18:32:09 - INFO -   Confiances: [1.0000000e+00 2.7561105e-08]
+2026-05-31 18:32:09 - INFO - 
+✓ Évaluation terminée
